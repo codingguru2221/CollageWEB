@@ -26,9 +26,9 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 z-50">
-          <img src={logo} alt="Excellence University" className="h-10 w-10 object-contain" />
+          <img src={logo} alt="Bhopal Institute of Technology and Science" className="h-10 w-10 object-contain" />
           <span className={`font-serif font-bold text-xl tracking-tight ${scrolled ? "text-primary" : "text-white"}`}>
-            Excellence University
+            Bhopal Institute of Technology and Science
           </span>
         </Link>
 

@@ -23,10 +23,10 @@ export default function Hero() {
           </span>
           <h1 className="text-5xl md:text-7xl font-serif font-bold leading-tight">
             Shaping the Future <br />
-            <span className="text-secondary">Through Excellence</span>
+            <span className="text-secondary">of Engineering & Science</span>
           </h1>
           <p className="text-lg md:text-xl text-white/90 max-w-xl leading-relaxed font-light">
-            Join a community of innovators, leaders, and thinkers. Discover your potential at Excellence University.
+            Join a community of innovators, engineers, and scientists. Discover your potential at Bhopal Institute of Technology and Science.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 pt-4">
             <Button size="lg" className="bg-primary hover:bg-primary/90 text-white min-w-[160px] h-12 text-base">

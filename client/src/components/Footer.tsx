@@ -12,13 +12,13 @@ export default function Footer() {
           {/* Brand */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center gap-2">
-              <img src={logo} alt="Excellence University" className="h-12 w-12 object-contain brightness-0 invert" />
+              <img src={logo} alt="Bhopal Institute of Technology and Science" className="h-12 w-12 object-contain brightness-0 invert" />
               <span className="font-serif font-bold text-2xl tracking-tight">
-                Excellence<br/>University
+                Bhopal Institute of<br/>Technology and Science
               </span>
             </Link>
             <p className="text-slate-400 leading-relaxed">
-              Empowering the next generation of leaders through world-class education and innovative research.
+              Empowering the next generation of engineers and scientists through quality education and innovation.
             </p>
             <div className="flex gap-4">
               {[Facebook, Twitter, Instagram, Linkedin].map((Icon, i) => (
@@ -63,22 +63,22 @@ export default function Footer() {
             <ul className="space-y-4 text-slate-400">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary shrink-0 mt-1" />
-                <span>123 University Avenue,<br />Academic City, AC 90210</span>
+                <span>Kukshi, District Dhar,<br />Madhya Pradesh, India</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-primary shrink-0" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 7292-255-500</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-primary shrink-0" />
-                <span>admissions@excellence.edu</span>
+                <span>info@bits-bpl.ac.in</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>&copy; 2026 Excellence University. All rights reserved.</p>
+          <p>&copy; 2026 Bhopal Institute of Technology and Science. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

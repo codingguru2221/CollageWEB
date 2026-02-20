@@ -15,10 +15,10 @@ export default function Features() {
       <div className="container mx-auto px-4">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 mb-4">
-            Why Choose Excellence?
+            Why Choose Bhopal Institute of Technology and Science?
           </h2>
           <p className="text-slate-600 text-lg">
-            We provide an environment that fosters intellectual curiosity and professional growth.
+            We provide an environment that fosters technical excellence and innovation in engineering and science.
           </p>
         </div>
 

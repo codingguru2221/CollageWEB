@@ -12,10 +12,10 @@ export default function NewsSection() {
         <div className="flex justify-between items-end mb-12">
           <div className="max-w-2xl">
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 mb-4">
-              Latest News & Events
+              Campus News & Events
             </h2>
             <p className="text-slate-600 text-lg">
-              Stay updated with the latest happenings at our campus.
+              Stay updated with the latest happenings at Bhopal Institute of Technology and Science.
             </p>
           </div>
           <Button variant="ghost" className="hidden md:flex text-primary hover:text-primary/80 group">
